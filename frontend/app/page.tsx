@@ -50,7 +50,7 @@ export default function Home() {
       formData.append("csv", file);
 
       const response = await axios.post(
-        "http://localhost:5000/api/upload",
+        "https://ai-csv-importer-vz0x.onrender.com/api/upload",
         formData,
       );
 
